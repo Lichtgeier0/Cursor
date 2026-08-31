@@ -1,0 +1,149 @@
+.app {
+  background: #16213e;
+  border: 1px solid #0f3460;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+.app__title {
+  margin: 0;
+  font-size: 2rem;
+  background: linear-gradient(90deg, #e94560, #ff9a8b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.app__subtitle {
+  margin: 0.25rem 0 1.5rem;
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+.todo-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.todo-form__input {
+  flex: 1;
+  padding: 0.65rem 0.85rem;
+  border-radius: 8px;
+  border: 1px solid #0f3460;
+  background: #0f1729;
+  color: inherit;
+  font-size: 1rem;
+}
+
+.todo-form__input:focus {
+  outline: 2px solid #e94560;
+  outline-offset: 1px;
+}
+
+.todo-form__button,
+.filters__button,
+.app__clear,
+.todo-item__delete {
+  cursor: pointer;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  font-size: 0.95rem;
+}
+
+.todo-form__button {
+  padding: 0.65rem 1.1rem;
+  background: #e94560;
+  color: white;
+  font-weight: 600;
+}
+
+.todo-form__button:hover {
+  background: #ff5c74;
+}
+
+.filters {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.filters__button {
+  padding: 0.35rem 0.8rem;
+  text-transform: capitalize;
+  background: transparent;
+  border-color: #0f3460;
+  color: inherit;
+}
+
+.filters__button--active {
+  background: #0f3460;
+  border-color: #e94560;
+}
+
+.todo-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.todo-list__empty {
+  opacity: 0.6;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.6rem 0.85rem;
+  border-radius: 10px;
+  background: #0f1729;
+  border: 1px solid #0f3460;
+}
+
+.todo-item__label {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  cursor: pointer;
+}
+
+.todo-item__title--done {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+
+.todo-item__delete {
+  background: transparent;
+  color: #e94560;
+  font-size: 1.35rem;
+  line-height: 1;
+  padding: 0 0.35rem;
+}
+
+.app__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1.25rem;
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+
+.app__clear {
+  padding: 0.35rem 0.8rem;
+  background: transparent;
+  border-color: #0f3460;
+  color: inherit;
+}
+
+.app__clear:hover {
+  border-color: #e94560;
+}
